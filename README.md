@@ -8,7 +8,13 @@ A personal landing page featuring a live clock, an abstract painting background,
 
 ---
 
-## 📁 Project Structure
+## �️ Preview
+
+![FuLong SHI Personal Webpage Preview](preview.png)
+
+---
+
+## �📁 Project Structure
 
 ```
 L1/
